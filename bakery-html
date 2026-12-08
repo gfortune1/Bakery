@@ -1,1 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Recipes</title>
+</html>/head>
+<body>
+<h1>Chocolate Fudge</h1>
+<img src="chocolate-fudge.jpg" alt="Squares of chocolate fudge on a plate">
 
+<h2>Description</h2>
+<p>This chocolate fudge is rich, smooth, and easy to make with three ingredients.</p>
+<p>Chill it until firm, then cut it into small squares to serve.</p>
+
+<h2>Ingredients</h2>
+<ul>
+<li>3 cups semisweet chocolate chips</li>
+<li>1 can (14 ounces) sweetened condensed milk</li>
+<li>1 teaspoon vanilla extract</li>
+</ul>
+
+<h2>Steps</h2>
+<ol>
+<li>Line an 8-inch square pan with parchment paper.</li>
+<li>Heat the chocolate chips and condensed milk over low heat, stirring until smooth.</li>
+<li>Remove from the heat and stir in the vanilla extract.</li>
+<li>Spread the mixture in the pan and refrigerate for at least 2 hours, until firm.</li>
+<li>Lift the fudge out of the pan and cut it into squares.</li>
+</ol>
+
+<h2>More Recipes</h2>
+<ul>
+<li><a href="#">Chocolate Brownies</a></li>
+<li><a href="#">Peanut Butter Cookies</a></li>
+</ul>
+</body>
+</html>
