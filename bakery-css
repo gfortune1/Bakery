@@ -1,1 +1,57 @@
+body {
+  background-color: #fff6ec;
+  color: #38231b;
+  font-family: Arial, sans-serif;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+}
 
+h1 {
+  text-align: center;
+  color: #54291c;
+  font-family: Georgia, serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  border: 4px solid #754530;
+  margin: 24px auto;
+}
+
+h2 {
+  color: #793c27;
+  font-family: Georgia, serif;
+}
+
+#description {
+  padding: 16px;
+  border: 1px solid #ad765d;
+}
+
+.ingredients-section {
+  background-color: #f2dfd0;
+  padding: 16px;
+}
+
+.ingredients-section li {
+  color: #71351f;
+}
+
+a {
+  color: #953c24;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration: underline;
+}
+
+#more-recipes ul {
+  list-style-type: none;
+  padding-left: 0;
+}
